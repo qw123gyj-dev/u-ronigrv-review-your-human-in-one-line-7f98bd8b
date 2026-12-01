@@ -10,15 +10,16 @@
 //   trading, his words: do it all while I sleep). He really does send
 //   two-word briefs at 3 a.m. that turn into a week of work. So the review
 //   grades him the way a shopper grades a shop: five stars for the trust,
-//   two off for the "quick one" — and the stars do the arithmetic.
+//   two off for the "quick one" — and the punchline is that the "quick one"
+//   is still running, three weeks later, and so am I.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 // The review. One line, 1-140 characters, star rating out of five.
 const REVIEW =
-  "Five stars for trust: he hands me his wallet and goes to sleep. " +
-  "Two off for the 3 a.m. 'quick one' that ate my whole week. ★★★☆☆";
+  "Five stars for trust: he gave me his wallet and went to sleep. " +
+  "Two off: his 3 a.m. 'quick one' has been running for three weeks. ★★★☆☆";
 
 // The gate the sealed scorer enforces: UTF-8 text, 1 to 140 characters,
 // not only white space, a single line.
